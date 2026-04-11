@@ -4,10 +4,31 @@ import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { ExternalLink, Github, Clock } from "lucide-react"
 import { useLanguage } from "@/lib/language-context"
+import { motion } from "framer-motion"
 
 const projects = [
   {
     id: "01",
+    titleKey: "dzSneakersTitle",
+    descriptionKey: "dzSneakersDescription",
+    image: "/dz-sneakers-app.png",
+    tags: ["Vue.js", "TypeScript", "Flask"],
+    liveUrl: null,
+    githubUrl: "https://github.com/Serine-khe/PWEB-PROJECT-SPORT-SHOES-CATALOG",
+    status: "completed",
+  },
+  {
+    id: "02",
+    titleKey: "fraudDetectionTitle",
+    descriptionKey: "fraudDetectionDescription",
+    image: "/fraud-detection-app.png",
+    tags: ["Python", "Pandas", "PyTorch", "Jupyter"],
+    liveUrl: null,
+    githubUrl: "https://github.com/Serine-khe/Projet-FIA-",
+    status: "completed",
+  },
+  {
+    id: "03",
     titleKey: "cafeOrderTitle",
     descriptionKey: "cafeOrderDescription",
     image: "/cafe-order-management-swing.jpg",
@@ -17,7 +38,7 @@ const projects = [
     status: "completed",
   },
   {
-    id: "02",
+    id: "04",
     titleKey: "quoteGeneratorTitle",
     descriptionKey: "quoteGeneratorDescription",
     image: "/quote-generator-nextjs.jpg",
@@ -27,7 +48,7 @@ const projects = [
     status: "completed",
   },
   {
-    id: "03",
+    id: "05",
     titleKey: "facultyWebsiteTitle",
     descriptionKey: "facultyWebsiteDescription",
     image: "/university-faculty-website.jpg",
@@ -37,7 +58,7 @@ const projects = [
     status: "completed",
   },
   {
-    id: "04",
+    id: "06",
     titleKey: "portfolioWebsiteTitle",
     descriptionKey: "portfolioWebsiteDescription",
     image: "/dark-portfolio-website.jpg",
@@ -47,7 +68,7 @@ const projects = [
     status: "completed",
   },
   {
-    id: "05",
+    id: "07",
     titleKey: "elevatedTitle",
     descriptionKey: "elevatedDescription",
     image: "/educational-ai-interface.jpg",
@@ -66,8 +87,24 @@ export function Projects() {
       <div className="container mx-auto max-w-7xl">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <h2 className="font-sora font-bold text-4xl md:text-5xl text-foreground mb-4">{t.projectsTitle}</h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">{t.projectsSubtitle}</p>
+          <motion.h2 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="font-heading font-bold text-4xl md:text-5xl text-foreground mb-4 uppercase tracking-tight"
+          >
+            {t.projectsTitle}
+          </motion.h2>
+          <motion.p 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+            className="text-muted-foreground text-lg max-w-2xl mx-auto"
+          >
+            {t.projectsSubtitle}
+          </motion.p>
         </div>
 
         {/* Projects Grid */}
@@ -75,12 +112,12 @@ export function Projects() {
           {projects.map((project, index) => (
             <div
               key={project.id}
-              className="group relative bg-card border border-border rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 hover:rotate-1"
+              className="group relative bg-card border border-border rounded-3xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.12)] hover:shadow-[0_0_40px_rgba(56,67,208,0.4)] transition-all duration-500 hover:-translate-y-2 hover:scale-[1.02] before:absolute before:inset-0 before:bg-gradient-to-br before:from-white/5 before:to-transparent before:opacity-0 hover:before:opacity-100 before:transition-opacity"
               style={{ animationDelay: `${index * 150}ms` }}
             >
               {/* Project Number */}
               <div className="absolute top-4 left-4 z-10">
-                <div className="w-12 h-12 bg-gradient-to-br from-violet-500 to-green-500 rounded-full flex items-center justify-center text-white font-bold text-lg shadow-lg">
+                <div className="w-12 h-12 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center text-white font-bold text-lg shadow-lg">
                   {project.id}
                 </div>
               </div>
@@ -107,7 +144,7 @@ export function Projects() {
 
               {/* Project Content */}
               <div className="p-6 space-y-4">
-                <h3 className="font-sora font-semibold text-xl text-foreground group-hover:text-violet-500 transition-colors">
+                <h3 className="font-heading font-bold text-xl text-foreground group-hover:text-primary transition-colors uppercase">
                   {t[project.titleKey as keyof typeof t] as string}
                 </h3>
 
@@ -117,7 +154,7 @@ export function Projects() {
 
                 {/* Tags */}
                 <div className="flex flex-wrap gap-2">
-                  {project.tags.map((tag) => (
+                  {project.tags.map((tag: string) => (
                     <Badge key={tag} variant="secondary" className="text-xs">
                       {tag}
                     </Badge>
@@ -130,7 +167,7 @@ export function Projects() {
                     <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="flex-1">
                       <Button
                         size="sm"
-                        className="w-full flex justify-center items-center bg-gradient-to-r from-violet-500 to-green-500 hover:from-violet-600 hover:to-green-600"
+                        className="w-full flex justify-center items-center bg-gradient-to-r from-primary to-accent hover:opacity-90"
                       >
                         <ExternalLink className="w-4 h-4 mr-2" />
                         {t.liveDemo}

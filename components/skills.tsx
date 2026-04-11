@@ -1,13 +1,16 @@
 "use client"
 
-import { useState, useEffect } from "react"
+import { useRef, useEffect, useCallback } from "react"
+import { useState } from "react"
 import { Button } from "@/components/ui/button"
 import { useLanguage } from "@/lib/language-context"
+import { gsap } from "gsap"
+import { motion } from "framer-motion"
 
 export function Skills() {
   const [activeTab, setActiveTab] = useState<"tech" | "hard" | "soft">("tech")
-  const [visibleSkills, setVisibleSkills] = useState<number>(0)
   const { t } = useLanguage()
+  const gridRef = useRef<HTMLDivElement>(null)
 
   const skillCategories = {
     tech: [
@@ -39,7 +42,6 @@ export function Skills() {
       { name: "Adaptability" },
       { name: "Critical Thinking" },
       { name: "Creativity" },
-    
     ],
   }
 
@@ -49,31 +51,59 @@ export function Skills() {
     soft: t.softSkills,
   }
 
+  // Bubble pop-in animation on tab change
+  const animateBubbles = useCallback(() => {
+    if (!gridRef.current) return
+    const cards = gridRef.current.querySelectorAll(".skill-bubble")
+    if (!cards.length) return
+
+    gsap.killTweensOf(cards)
+    gsap.set(cards, { scale: 0, opacity: 0, transformOrigin: "50% 50%" })
+
+    cards.forEach((card, i) => {
+      const rotation = (i % 2 === 0 ? -1 : 1) * gsap.utils.random(3, 8)
+      const delay = i * 0.08 + gsap.utils.random(-0.02, 0.02)
+
+      gsap.to(card, {
+        scale: 1,
+        opacity: 1,
+        rotation: rotation,
+        duration: 0.6,
+        delay: delay,
+        ease: "elastic.out(1, 0.5)",
+      })
+    })
+  }, [])
+
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            setVisibleSkills(skillCategories[activeTab].length)
-          }
-        })
-      },
-      { threshold: 0.3 },
-    )
-
-    const section = document.getElementById("skills")
-    if (section) observer.observe(section)
-
-    return () => observer.disconnect()
-  }, [activeTab, skillCategories])
+    // Small delay for DOM to render new cards
+    const timeout = setTimeout(animateBubbles, 50)
+    return () => clearTimeout(timeout)
+  }, [activeTab, animateBubbles])
 
   return (
     <section id="skills" className="py-20 px-6 bg-muted/30">
       <div className="container mx-auto max-w-4xl">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <h2 className="font-sora font-bold text-4xl md:text-5xl text-foreground mb-4">{t.skillsTitle}</h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">{t.skillsSubtitle}</p>
+          <motion.h2 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="font-heading font-bold text-4xl md:text-5xl text-foreground mb-4 uppercase tracking-tight"
+          >
+            {t.skillsTitle}
+          </motion.h2>
+          <motion.p 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+            className="text-muted-foreground text-lg max-w-2xl mx-auto"
+          >
+            {t.skillsSubtitle}
+          </motion.p>
         </div>
 
         {/* Tabbed Interface */}
@@ -87,11 +117,10 @@ export function Skills() {
                   size="sm"
                   onClick={() => {
                     setActiveTab(key as "tech" | "hard" | "soft")
-                    setVisibleSkills(0)
                   }}
                   className={`rounded-full px-6 py-2 transition-all duration-300 hover:scale-105 ${
                     activeTab === key
-                      ? "bg-gradient-to-r from-violet-500 to-green-500 text-white shadow-lg"
+                      ? "bg-gradient-to-r from-primary to-accent text-white shadow-lg"
                       : "hover:bg-muted"
                   }`}
                 >
@@ -101,23 +130,18 @@ export function Skills() {
             </div>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {skillCategories[activeTab].map((skill, index) => (
+          <div ref={gridRef} className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {skillCategories[activeTab].map((skill) => (
               <div
                 key={skill.name}
-                className={`bg-card border border-border rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-500 hover:-translate-y-2 hover:scale-105 cursor-pointer group ${
-                  index < visibleSkills ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
-                }`}
-                style={{
-                  animationDelay: `${index * 100}ms`,
-                  transitionDelay: `${index * 50}ms`,
-                }}
+                className="skill-bubble bg-card border border-border rounded-full px-6 py-5 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 cursor-pointer group"
+                style={{ willChange: "transform, opacity" }}
               >
                 <div className="text-center">
-                  <h3 className="font-medium text-foreground group-hover:text-violet-500 transition-colors duration-300">
+                  <h3 className="font-medium text-foreground group-hover:text-primary transition-colors duration-300">
                     {skill.name}
                   </h3>
-                  <div className="mt-3 w-12 h-1 bg-gradient-to-r from-violet-500 to-green-500 rounded-full mx-auto group-hover:w-16 transition-all duration-300" />
+                  <div className="mt-3 w-12 h-1 bg-gradient-to-r from-primary to-accent rounded-full mx-auto group-hover:w-16 transition-all duration-300" />
                 </div>
               </div>
             ))}

@@ -1,4 +1,5 @@
 import { Github, Linkedin, Mail, Heart } from "lucide-react"
+import ASCIIText from "./ASCIIText"
 
 export function Footer() {
   const currentYear = new Date().getFullYear()
@@ -36,8 +37,10 @@ export function Footer() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
-            <h3 className="text-2xl font-bold mb-4">Serine KHEDDACHE</h3>
-            <p className="text-muted-foreground mb-4">
+            <div className="mb-4 h-32 relative -ml-4">
+               <ASCIIText text="Serine" enableWaves={true} asciiFontSize={8} />
+            </div>
+            <p className="text-muted-foreground mb-4 pt-4">
               Software Engineering student passionate about creating innovative solutions and building exceptional
               digital experiences.
             </p>
@@ -81,7 +84,7 @@ export function Footer() {
 
         <div className="border-t mt-8 pt-8 text-center">
           <p className="text-muted-foreground flex items-center justify-center gap-1">
-            © {currentYear} Serine KHEDDACHE. Made with <Heart className="h-4 w-4 text-red-500" /> and lots of coffee.
+            © {currentYear} Serine. Made with <Heart className="h-4 w-4 text-red-500" /> and lots of coffee.
           </p>
         </div>
       </div>

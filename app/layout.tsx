@@ -1,15 +1,22 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { Poppins } from "next/font/google"
+import { Oswald, Montserrat } from "next/font/google"
 import { ThemeProvider } from "@/components/theme-provider"
 import { LanguageProvider } from "@/lib/language-context"
 import "./globals.css"
 
-const poppins = Poppins({
+const oswald = Oswald({
   subsets: ["latin"],
   display: "swap",
-  variable: "--font-poppins",
-  weight: ["300", "400", "500", "600", "700"],
+  variable: "--font-heading",
+  weight: ["200", "300", "400", "500", "600", "700"],
+})
+
+const montserrat = Montserrat({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-body",
+  weight: ["300", "400", "500", "600", "700", "800"],
 })
 
 export const metadata: Metadata = {
@@ -38,7 +45,7 @@ export default function RootLayout({
               (function() {
                 const stored = localStorage.getItem("theme");
                 const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-                const theme = stored || "dark"; // default = dark
+                const theme = stored || "light"; // default = light
                 const resolved = theme === "system"
                   ? (prefersDark ? "dark" : "light")
                   : theme;
@@ -49,9 +56,9 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${poppins.variable} font-sans antialiased overflow-x-hidden`}
+        className={`${oswald.variable} ${montserrat.variable} font-sans antialiased overflow-x-hidden`}
       >
-        <ThemeProvider attribute="class" defaultTheme="dark">
+        <ThemeProvider attribute="class" defaultTheme="light">
           <LanguageProvider>{children}</LanguageProvider>
         </ThemeProvider>
       </body>

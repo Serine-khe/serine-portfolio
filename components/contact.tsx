@@ -6,6 +6,7 @@ import { Textarea } from "@/components/ui/textarea"
 import { Button } from "@/components/ui/button"
 import { Mail, Github, Linkedin, Send } from "lucide-react"
 import { useLanguage } from "@/lib/language-context"
+import { motion } from "framer-motion"
 
 export function Contact() {
   const { t } = useLanguage()
@@ -35,14 +36,30 @@ export function Contact() {
     <section id="contact" className="py-20 px-4 sm:px-6 lg:px-8">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-4">{t.contactTitle}</h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">{t.contactSubtitle}</p>
+          <motion.h2 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="font-heading text-4xl sm:text-5xl font-bold mb-4 uppercase tracking-tight"
+          >
+            {t.contactTitle}
+          </motion.h2>
+          <motion.p 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+            className="text-lg text-muted-foreground max-w-2xl mx-auto"
+          >
+            {t.contactSubtitle}
+          </motion.p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           {/* Left Column - Contact Info */}
           <div>
-            <h3 className="text-2xl font-semibold mb-6">{t.letsConnect}</h3>
+            <h3 className="font-heading text-2xl font-bold mb-6 uppercase tracking-tight">{t.letsConnect}</h3>
             <p className="text-muted-foreground mb-8">{t.connectDescription}</p>
 
             <div className="space-y-6">
@@ -110,7 +127,7 @@ export function Contact() {
                 />
                 <Button
                   type="submit"
-                  className="w-full bg-gradient-to-r from-violet-500 to-green-500 hover:from-violet-600 hover:to-green-600 text-white border-none shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
+                  className="w-full bg-gradient-to-r from-primary to-accent hover:opacity-90 text-white border-none shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
                 >
                   <Send className="mr-2 h-4 w-4" />
                   {t.sendMessage}

@@ -66,7 +66,7 @@ function LanguageMenu({
             >
               {lang.label}
               {currentLanguage === lang.code && (
-                <span className="ml-2 text-violet-600">✓</span>
+                <span className="ml-2 text-primary">✓</span>
               )}
             </button>
           ))}
@@ -131,7 +131,7 @@ export function Header() {
       <div className="container mx-auto px-4 sm:px-6 py-3 sm:py-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <div className="font-sora font-bold text-lg sm:text-xl text-foreground">Serine.</div>
+          <div className="font-heading font-bold text-lg sm:text-xl text-foreground uppercase tracking-tight">Serine.</div>
 
           {/* Desktop Navigation */}
           <nav className="hidden lg:flex items-center space-x-6 xl:space-x-8">
@@ -142,7 +142,7 @@ export function Header() {
                 className="group relative px-3 py-2 text-sm font-medium text-muted-foreground transition-all duration-300 hover:text-foreground hover:scale-105"
               >
                 <span className="transition-all duration-300">{item.label}</span>
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-violet-500 to-green-500 transition-all duration-300 group-hover:w-full" />
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-primary to-accent transition-all duration-300 group-hover:w-full" />
               </button>
             ))}
           </nav>
@@ -151,7 +151,7 @@ export function Header() {
           <div className="hidden md:flex items-center space-x-2 sm:space-x-4">
             <Button
               onClick={downloadCV}
-              className="flex items-center gap-2 bg-violet-600 hover:bg-violet-700 text-white font-medium border-none shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 px-3 sm:px-4 py-2 text-sm"
+              className="flex items-center gap-2 bg-primary hover:bg-primary/90 text-primary-foreground font-medium border-none shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 px-3 sm:px-4 py-2 text-sm"
             >
               <Download className="h-3 w-3 sm:h-4 sm:w-4" />
               <span className="hidden sm:inline">{t.cv}</span>
@@ -220,7 +220,7 @@ export function Header() {
             <div className="flex items-center justify-between pt-4 px-4 border-t border-border/50 mt-4">
               <Button
                 onClick={downloadCV}
-                className="flex items-center gap-2 bg-violet-600 hover:bg-violet-700 text-white font-medium border-none shadow-lg hover:shadow-xl transition-all duration-300 px-4 py-2 text-sm"
+                className="flex items-center gap-2 bg-primary hover:bg-primary/90 text-primary-foreground font-medium border-none shadow-lg hover:shadow-xl transition-all duration-300 px-4 py-2 text-sm"
               >
                 <Download className="h-4 w-4" />
                 {t.cv}
