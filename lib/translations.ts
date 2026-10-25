@@ -74,12 +74,25 @@ export const translations = {
     dzSneakersDescription: "A complete sneakers catalogue developed with Vue.js, TypeScript and Flask.",
     fraudDetectionTitle: "Credit Card Fraud Detection",
     fraudDetectionDescription: "An AI model to detect credit card frauds using Python, Pandas and PyTorch.",
+    gestureStudioTitle: "Gesture Studio",
+    gestureStudioDescription: "Play music with your hands through your webcam. Real-time hand tracking turns gestures into chords and notes on a live synth, with a free-play mode and song play-along guides.",
+    traceTitle: "Trace",
+    traceDescription: "A detective video game for learning SQL: solve mysteries, puzzles and crime investigations by querying the evidence to crack each case.",
 
     // Experience Section
     experienceTitle: "Experience & Leadership",
     experienceSubtitle:
       "My journey through different leadership roles, academic achievements, and experiences that have shaped my skills and perspective",
     keyAchievements: "Key Achievements:",
+    sgaInternTitle: "IT Intern",
+    sgaInternOrg: "Société Générale Algérie - IT Department (SIOP)",
+    sgaInternDate: "Sep - Oct 2026",
+    sgaInternDescription:
+      "Internship in the bank's IT department (SIOP), discovering how computer science powers banking and finance.",
+    sgaInternAchievements: [
+      "Discovered the information systems behind day-to-day banking operations",
+      "Learned how IT teams support banking and finance activities",
+    ],
     marketingManagerTitle: "Marketing Manager",
     marketingManagerOrg: "DevUp Student Club - University of Boumerdes",
     marketingManagerDate: "2024-2025",
@@ -261,12 +274,25 @@ export const translations = {
     dzSneakersDescription: "Catalogue complet de sneakers développé avec Vue.js, TypeScript et Flask.",
     fraudDetectionTitle: "Détection de Fraude",
     fraudDetectionDescription: "Modèle d'IA pour détecter les fraudes à la carte bancaire via Python et PyTorch.",
+    gestureStudioTitle: "Gesture Studio",
+    gestureStudioDescription: "Jouez de la musique avec vos mains via votre webcam. Le suivi des mains en temps réel transforme vos gestes en accords et en notes sur un synthé live, avec un mode jeu libre et des guides pour jouer vos chansons.",
+    traceTitle: "Trace",
+    traceDescription: "Un jeu vidéo d'enquête pour apprendre le SQL : résolvez des mystères, des énigmes et des affaires criminelles en interrogeant les preuves.",
 
     // Experience Section
     experienceTitle: "Expérience & Leadership",
     experienceSubtitle:
       "Mon parcours à travers divers rôles de leadership et académiques",
     keyAchievements: "Réalisations Clés :",
+    sgaInternTitle: "Stagiaire IT",
+    sgaInternOrg: "Société Générale Algérie - Département IT (SIOP)",
+    sgaInternDate: "Sept. - Oct. 2026",
+    sgaInternDescription:
+      "Stage au sein du département informatique (SIOP) de la banque, à la découverte de l'informatique au service de la banque et de la finance.",
+    sgaInternAchievements: [
+      "Découverte des systèmes d'information au cœur des opérations bancaires",
+      "Compréhension du rôle des équipes IT dans les activités bancaires et financières",
+    ],
     marketingManagerTitle: "Responsable Marketing",
     marketingManagerOrg: "Club Étudiant DevUp - Université de Boumerdes",
     marketingManagerDate: "2024-2025",
@@ -443,12 +469,25 @@ export const translations = {
     dzSneakersDescription: "Catalogo completo di sneakers con Vue.js, TypeScript e Flask.",
     fraudDetectionTitle: "Rilevamento Frodi",
     fraudDetectionDescription: "Modello IA per rilevare frodi bancarie con Python e PyTorch.",
+    gestureStudioTitle: "Gesture Studio",
+    gestureStudioDescription: "Suona musica con le mani tramite la webcam. Il tracciamento delle mani in tempo reale trasforma i gesti in accordi e note su un synth dal vivo, con modalità libera e guide per suonare le canzoni.",
+    traceTitle: "Trace",
+    traceDescription: "Un videogioco investigativo per imparare SQL: risolvi misteri, enigmi e indagini criminali interrogando le prove.",
 
     // Experience Section
     experienceTitle: "Esperienza & Leadership",
     experienceSubtitle:
       "Il mio percorso attraverso ruoli di leadership e accademici",
     keyAchievements: "Risultati Principali:",
+    sgaInternTitle: "Stagista IT",
+    sgaInternOrg: "Société Générale Algérie - Dipartimento IT (SIOP)",
+    sgaInternDate: "Set - Ott 2026",
+    sgaInternDescription:
+      "Tirocinio nel dipartimento informatico (SIOP) della banca, scoprendo come l'informatica supporta il settore bancario e finanziario.",
+    sgaInternAchievements: [
+      "Scoperta dei sistemi informativi alla base delle operazioni bancarie",
+      "Comprensione del ruolo dei team IT nelle attività bancarie e finanziarie",
+    ],
     marketingManagerTitle: "Responsabile Marketing",
     marketingManagerOrg: "Club DevUp - Università di Boumerdes",
     marketingManagerDate: "2024-2025",
@@ -624,12 +663,25 @@ export const translations = {
     dzSneakersDescription: "Catálogo completo de calzado deportivo con Vue.js, TypeScript y Flask.",
     fraudDetectionTitle: "Detección de Fraude",
     fraudDetectionDescription: "Modelo de IA para detectar fraude en tarjetas usando Python y PyTorch.",
+    gestureStudioTitle: "Gesture Studio",
+    gestureStudioDescription: "Toca música con las manos a través de tu webcam. El seguimiento de manos en tiempo real convierte los gestos en acordes y notas en un sintetizador en vivo, con modo libre y guías para tocar canciones.",
+    traceTitle: "Trace",
+    traceDescription: "Un videojuego de detectives para aprender SQL: resuelve misterios, acertijos e investigaciones criminales consultando las pruebas.",
 
     // Experience Section
     experienceTitle: "Experiencia y Liderazgo",
     experienceSubtitle:
       "Mi viaje a través de roles de liderazgo y experiencias que han formado mis habilidades",
     keyAchievements: "Logros Clave:",
+    sgaInternTitle: "Pasante de TI",
+    sgaInternOrg: "Société Générale Algérie - Departamento de TI (SIOP)",
+    sgaInternDate: "Sep - Oct 2026",
+    sgaInternDescription:
+      "Pasantía en el departamento de informática (SIOP) del banco, descubriendo cómo la informática impulsa la banca y las finanzas.",
+    sgaInternAchievements: [
+      "Descubrí los sistemas de información detrás de las operaciones bancarias",
+      "Comprendí el papel de los equipos de TI en la banca y las finanzas",
+    ],
     marketingManagerTitle: "Responsable de Marketing",
     marketingManagerOrg: "Club DevUp - Universidad de Boumerdes",
     marketingManagerDate: "2024-2025",
@@ -807,12 +859,25 @@ export const translations = {
     dzSneakersDescription: "Sportschuh-Katalog mit Vue.js, TypeScript und Flask.",
     fraudDetectionTitle: "Betrugserkennung",
     fraudDetectionDescription: "KI-Modell zur Erkennung von Kreditkartenbetrug mit Python.",
+    gestureStudioTitle: "Gesture Studio",
+    gestureStudioDescription: "Musik mit den Händen über die Webcam spielen. Echtzeit-Handtracking verwandelt Gesten in Akkorde und Töne auf einem Live-Synthesizer, mit freiem Spielmodus und Song-Anleitungen.",
+    traceTitle: "Trace",
+    traceDescription: "Ein Detektiv-Videospiel zum Lernen von SQL: Löse Rätsel, Geheimnisse und Kriminalfälle, indem du die Beweise abfragst.",
 
     // Experience Section
     experienceTitle: "Erfahrung & Führung",
     experienceSubtitle:
       "Mein Weg durch verschiedene Rollen, die meine Perspektive geprägt haben",
     keyAchievements: "Wichtigste Erfolge:",
+    sgaInternTitle: "IT-Praktikantin",
+    sgaInternOrg: "Société Générale Algérie - IT-Abteilung (SIOP)",
+    sgaInternDate: "Sep - Okt 2026",
+    sgaInternDescription:
+      "Praktikum in der IT-Abteilung (SIOP) der Bank, mit Einblicken in die Rolle der Informatik im Bank- und Finanzwesen.",
+    sgaInternAchievements: [
+      "Einblick in die Informationssysteme hinter dem täglichen Bankbetrieb",
+      "Kennenlernen der Arbeit von IT-Teams im Bank- und Finanzwesen",
+    ],
     marketingManagerTitle: "Marketing-Managerin",
     marketingManagerOrg: "DevUp Club - Universität Boumerdes",
     marketingManagerDate: "2024-2025",
@@ -988,12 +1053,25 @@ export const translations = {
     dzSneakersDescription: "Catálogo de calçado desportivo com Vue.js, TypeScript e Flask.",
     fraudDetectionTitle: "Deteção de Fraude",
     fraudDetectionDescription: "Modelo de IA para detetar fraude em cartões com Python.",
+    gestureStudioTitle: "Gesture Studio",
+    gestureStudioDescription: "Toque música com as mãos através da webcam. O rastreamento das mãos em tempo real transforma gestos em acordes e notas num sintetizador ao vivo, com modo livre e guias para tocar músicas.",
+    traceTitle: "Trace",
+    traceDescription: "Um videojogo de detetives para aprender SQL: resolva mistérios, enigmas e investigações criminais consultando as provas.",
 
     // Experience Section
     experienceTitle: "Experiência & Liderança",
     experienceSubtitle:
       "Minha trajetória através de papéis que moldaram minhas habilidades",
     keyAchievements: "Principais Conquistas:",
+    sgaInternTitle: "Estagiária de TI",
+    sgaInternOrg: "Société Générale Algérie - Departamento de TI (SIOP)",
+    sgaInternDate: "Set - Out 2026",
+    sgaInternDescription:
+      "Estágio no departamento de informática (SIOP) do banco, descobrindo como a informática impulsiona a banca e as finanças.",
+    sgaInternAchievements: [
+      "Descoberta dos sistemas de informação por trás das operações bancárias",
+      "Compreensão do papel das equipas de TI na banca e nas finanças",
+    ],
     marketingManagerTitle: "Gerente de Marketing",
     marketingManagerOrg: "Club DevUp - Universidade de Boumerdes",
     marketingManagerDate: "2024-2025",

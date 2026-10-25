@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f2126"/>
+      <stop offset="1" stop-color="#14151a"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff8a5c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ff8a5c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7cc4ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7cc4ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="200" cy="225" r="200" fill="url(#glowL)"/>
+  <circle cx="600" cy="225" r="200" fill="url(#glowR)"/>
+
+  <!-- left hand: tracked landmarks, two fingers up (chord) -->
+  <g stroke="#ff8a5c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M200 340 L160 300 L140 260"/>
+    <path d="M200 340 L185 260 L180 200 L178 150"/>
+    <path d="M200 340 L210 260 L215 195 L218 140"/>
+    <path d="M200 340 L232 270 L240 250 L232 268"/>
+    <path d="M200 340 L250 285 L258 268 L250 282"/>
+    <path d="M160 300 L185 260 L210 260 L232 270 L250 285"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="200" cy="340" r="7"/><circle cx="160" cy="300" r="6"/><circle cx="140" cy="260" r="6"/>
+    <circle cx="185" cy="260" r="6"/><circle cx="180" cy="200" r="6"/><circle cx="178" cy="150" r="7"/>
+    <circle cx="210" cy="260" r="6"/><circle cx="215" cy="195" r="6"/><circle cx="218" cy="140" r="7"/>
+    <circle cx="232" cy="270" r="6"/><circle cx="250" cy="285" r="6"/>
+  </g>
+
+  <!-- equalizer bars -->
+  <g stroke-linecap="round" stroke-width="22">
+    <path d="M330 270 V180" stroke="#ff8a5c"/>
+    <path d="M375 300 V130" stroke="#ff8a5c"/>
+    <path d="M420 280 V170" stroke="#ffb08f"/>
+    <path d="M465 310 V120" stroke="#7cc4ff"/>
+    <path d="M510 265 V190" stroke="#7cc4ff"/>
+  </g>
+
+  <!-- right hand: open palm (sound) -->
+  <g stroke="#7cc4ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M610 340 L570 300 L548 262"/>
+    <path d="M610 340 L590 255 L580 195 L575 150"/>
+    <path d="M610 340 L615 250 L618 185 L620 135"/>
+    <path d="M610 340 L640 255 L650 195 L656 152"/>
+    <path d="M610 340 L662 270 L680 225 L692 192"/>
+    <path d="M570 300 L590 255 L615 250 L640 255 L662 270"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="610" cy="340" r="7"/><circle cx="570" cy="300" r="6"/><circle cx="548" cy="262" r="6"/>
+    <circle cx="590" cy="255" r="6"/><circle cx="580" cy="195" r="6"/><circle cx="575" cy="150" r="7"/>
+    <circle cx="615" cy="250" r="6"/><circle cx="618" cy="185" r="6"/><circle cx="620" cy="135" r="7"/>
+    <circle cx="640" cy="255" r="6"/><circle cx="650" cy="195" r="6"/><circle cx="656" cy="152" r="7"/>
+    <circle cx="662" cy="270" r="6"/><circle cx="680" cy="225" r="6"/><circle cx="692" cy="192" r="7"/>
+  </g>
+
+  <text x="400" y="395" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="6" fill="#ffffff">GESTURE STUDIO</text>
+</svg>

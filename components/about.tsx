@@ -138,6 +138,11 @@ export function About() {
                     <span className="text-pink-600 dark:text-[#a5d6ff]">{'"TypeScript"'}</span><span className="text-slate-700 dark:text-[#c9d1d9]">,</span>{" "}
                     <span className="text-pink-600 dark:text-[#a5d6ff]">{'"Python"'}</span>
                     <span className="text-slate-700 dark:text-[#c9d1d9]">],</span>{"\n"}
+                    {"  "}<span className="text-blue-600 dark:text-[#79c0ff]">languages</span><span className="text-slate-700 dark:text-[#c9d1d9]">:</span>{" "}
+                    <span className="text-slate-700 dark:text-[#c9d1d9]">[</span>
+                    <span className="text-pink-600 dark:text-[#a5d6ff]">{'"French (C2, TCF)"'}</span><span className="text-slate-700 dark:text-[#c9d1d9]">,</span>{" "}
+                    <span className="text-pink-600 dark:text-[#a5d6ff]">{'"English (C2, EF SET)"'}</span>
+                    <span className="text-slate-700 dark:text-[#c9d1d9]">],</span>{"\n"}
                     {"  "}<span className="text-blue-600 dark:text-[#79c0ff]">available</span><span className="text-slate-700 dark:text-[#c9d1d9]">:</span>{" "}
                     <span className="text-blue-600 dark:text-[#79c0ff]">true</span>{"\n"}
                     <span className="text-slate-700 dark:text-[#c9d1d9]">{"}"}</span><span className="text-slate-700 dark:text-[#c9d1d9]">;</span>

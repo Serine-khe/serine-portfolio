@@ -13,6 +13,18 @@ export function Experience() {
 
   const experiences = [
     {
+      titleKey: "sgaInternTitle",
+      companyKey: "sgaInternOrg",
+      location: "Algiers, Algeria",
+      period: t.sgaInternDate,
+      type: "Internship",
+      descriptionKey: "sgaInternDescription",
+      achievementsKey: "sgaInternAchievements",
+      technologies: ["Banking IT", "Information Systems", "Finance"],
+      logo: "/internship-logo.svg",
+      logoAlt: "Société Générale Algérie Logo",
+    },
+    {
       titleKey: "tedxHrTitle",
       companyKey: "tedxHrOrg",
       location: "University of Boumerdes",
@@ -83,7 +95,7 @@ export function Experience() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="text-3xl sm:text-4xl font-bold mb-4 uppercase tracking-tight"
+            className="font-heading font-bold text-4xl md:text-5xl text-foreground mb-4 uppercase tracking-tight"
           >
             {t.experienceTitle}
           </motion.h2>
@@ -136,7 +148,7 @@ export function Experience() {
                         />
                       </div>
                       <div>
-                        <CardTitle className="text-xl mb-2">{t[exp.titleKey as keyof typeof t] as string}</CardTitle>
+                        <CardTitle className="font-heading text-xl mb-2 uppercase tracking-tight">{t[exp.titleKey as keyof typeof t] as string}</CardTitle>
                         <CardDescription className="text-lg font-medium text-foreground">
                           {t[exp.companyKey as keyof typeof t] as string}
                         </CardDescription>

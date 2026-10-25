@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1b2f"/>
+      <stop offset="1" stop-color="#0e0f1c"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#3843d0" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#3843d0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#lamp)"/>
+
+  <!-- evidence board: pinned cards joined by red string -->
+  <g stroke="#ff4f7a" stroke-width="2.5" fill="none" opacity="0.9">
+    <path d="M110 95 L285 150 L170 300 L110 95"/>
+    <path d="M285 150 L330 330"/>
+  </g>
+  <g font-family="Consolas, Menlo, monospace" font-size="13" fill="#1a1b2f">
+    <g transform="rotate(-6 110 95)">
+      <rect x="60" y="70" width="100" height="62" rx="3" fill="#f3efe6"/>
+      <text x="72" y="98">suspects</text>
+      <text x="72" y="118" fill="#6b6b80">id · name</text>
+    </g>
+    <g transform="rotate(5 285 150)">
+      <rect x="235" y="125" width="100" height="62" rx="3" fill="#f3efe6"/>
+      <text x="247" y="153">alibis</text>
+      <text x="247" y="173" fill="#6b6b80">time · place</text>
+    </g>
+    <g transform="rotate(-3 170 300)">
+      <rect x="120" y="275" width="100" height="62" rx="3" fill="#f3efe6"/>
+      <text x="132" y="303">evidence</text>
+      <text x="132" y="323" fill="#6b6b80">item · room</text>
+    </g>
+    <g transform="rotate(7 330 330)">
+      <rect x="285" y="310" width="90" height="56" rx="3" fill="#ff4f7a"/>
+      <text x="300" y="343" fill="#ffffff" font-weight="700">CASE #1</text>
+    </g>
+  </g>
+  <g fill="#ff4f7a">
+    <circle cx="110" cy="78" r="5"/><circle cx="285" cy="132" r="5"/><circle cx="170" cy="282" r="5"/>
+  </g>
+
+  <!-- query terminal -->
+  <rect x="430" y="80" width="320" height="180" rx="12" fill="#0b0c17" stroke="#3843d0" stroke-width="2"/>
+  <circle cx="452" cy="102" r="5" fill="#ff4f7a"/><circle cx="470" cy="102" r="5" fill="#f5c26b"/><circle cx="488" cy="102" r="5" fill="#5fd38d"/>
+  <g font-family="Consolas, Menlo, monospace" font-size="17">
+    <text x="452" y="142"><tspan fill="#7c86ff">SELECT</tspan><tspan fill="#e6e6f0"> name</tspan></text>
+    <text x="452" y="168"><tspan fill="#7c86ff">FROM</tspan><tspan fill="#e6e6f0"> suspects s</tspan></text>
+    <text x="452" y="194"><tspan fill="#7c86ff">JOIN</tspan><tspan fill="#e6e6f0"> alibis a</tspan><tspan fill="#7c86ff"> ON</tspan><tspan fill="#e6e6f0"> ...</tspan></text>
+    <text x="452" y="220"><tspan fill="#7c86ff">WHERE</tspan><tspan fill="#e6e6f0"> a.place </tspan><tspan fill="#7c86ff">IS NULL</tspan><tspan fill="#e6e6f0">;</tspan></text>
+    <rect x="452" y="232" width="10" height="18" fill="#ff4f7a"/>
+  </g>
+
+  <!-- magnifying glass -->
+  <g transform="translate(600 330)">
+    <circle r="46" fill="#3843d0" fill-opacity="0.15" stroke="#e6e6f0" stroke-width="9"/>
+    <path d="M33 33 L78 78" stroke="#e6e6f0" stroke-width="14" stroke-linecap="round"/>
+  </g>
+
+  <text x="430" y="408" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="10" fill="#ffffff">TRACE</text>
+</svg>
